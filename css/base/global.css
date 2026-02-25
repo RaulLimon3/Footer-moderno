@@ -31,7 +31,7 @@ ul, ol {
 
 .bottom-container h1 {
     font-weight: var(--font-weight-bold);
-    font-size: var(--font-size-lg);
+    font-size: var(--font-size-xl);
 }
 
 footer {
@@ -41,5 +41,6 @@ footer {
 .footer-container {
     display: flex;
     flex-direction: column;
+    justify-content: center;
     gap: var(--spacing-lg);
 }
