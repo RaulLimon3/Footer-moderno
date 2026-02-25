@@ -1,0 +1,45 @@
+body {
+    font-family: var(--font-family-base);
+    line-height: var(--line-hight-base);
+    background: var(--color-background);
+    color: var(--color-text);
+}
+
+a {
+    text-decoration: none;
+    color: var(--color-text-light);
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-weight: normal;
+    margin-bottom: var(--spacing-md);
+}
+
+ul, ol {
+    list-style: none;
+    padding-left: 0;
+}
+
+.bottom-container {
+    background: var(--color-secundary);
+    color: var(--color-text-muted);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 20vh;
+}
+
+.bottom-container h1 {
+    font-weight: var(--font-weight-bold);
+    font-size: var(--font-size-lg);
+}
+
+footer {
+    padding: var(--spacing-lg);
+}
+
+.footer-container {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-lg);
+}

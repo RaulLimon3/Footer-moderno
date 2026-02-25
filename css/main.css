@@ -1,0 +1,4 @@
+@import './base/resets.css';
+@import './base/variables.css';
+@import './base/global.css';
+@import './layout/footer.css';
