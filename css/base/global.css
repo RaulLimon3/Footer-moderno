@@ -44,3 +44,26 @@ footer {
     justify-content: center;
     gap: var(--spacing-lg);
 }
+
+@media screen and (min-width: 768px) {
+    .footer-container {
+        gap: var(--spacing-xl);
+    }
+}
+
+@media screen and (min-width: 1024px) {
+    footer {
+        width: 100%;
+        height: calc(100vh - 20vh);
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        padding: var(--spacing-2xl);
+    }
+    
+    .footer-container {
+        width: 100%;
+        max-width: var(--container-max-width);
+    }
+}
